@@ -56,6 +56,4 @@ Contributions to improve the project are welcome! Feel free to fork this reposit
 
 ---
 
-### License  
 
-This project is open-source and available under the [MIT License](LICENSE).
